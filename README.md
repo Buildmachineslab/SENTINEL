@@ -1,6 +1,6 @@
 # SENTINEL — Core Reliability Extraction Pipeline
 
-This repository contains the ROS 2 (Humble) reference implementation and dataset release accompanying [Failure Recovery Without the GPU: Training-Free, Locally-Computed Reliability Primitives for Range-Only LiDAR Robots](https://arxiv.org/abs/2606.04853). See the paper for the method and reported results.
+This repository contains the ROS 2 (Humble) reference implementation and dataset release accompanying [Teaching Robots to Say 'I Don't Know': SENTINEL for Uncertainty-Aware SLAM](https://arxiv.org/abs/2606.04853). See the paper for the method and reported results.
 
 ## Nodes
 
